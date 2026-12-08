@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mystery Number Challenge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="game-container">
+
+        <h1> Mystery Number Challenge </h1>
+        <p>Guess the secret number between 1 and 100!</p>
+
+        <h3>Select Difficulty</h3>
+
+        <select id="difficulty">
+            <option value="10">Easy (10 Attempts)</option>
+            <option value="7">Medium (7 Attempts)</option>
+            <option value="5">Hard (5 Attempts)</option>
+        </select>
+
+        <h2>Enter Your Guess</h2>
+
+        <input type="number" id="guessInput" placeholder="Enter a number">
+
+        <button onclick="checkGuess()">Guess</button>
+
+        <h3 id="message">Good luck!</h3>
+
+        <p>Attempts Left: <span id="attempts">10</span></p>
+
+        <p>Your Previous Guesses: <span id="previous"></span></p>
+
+        <button onclick="newGame()" class="new-game">
+            New Game
+        </button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
